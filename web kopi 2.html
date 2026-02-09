@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lopasupa Coffee</title>
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body background="BG_Lopasupa.jpg">
+
+  <!-- NAVBAR -->
+  <header>
+
+    <!-- OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+
+    <!-- SIDE MENU -->
+    <aside class="side-menu" id="sideMenu">
+        <button class="close-menu" id="closeMenu">✕</button>
+
+        <ul>
+          <li><a href="#features">Fitur</a></li>
+          <li><a href="#products">Produk</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </aside>
+
+    <h1>Lopasupa Coffee Beans</h1>
+    <nav class="navbar-right" >
+      <a href="#features">Fitur</a>
+      <a href="#contact">Kontak</a>
+
+      <button class="cart-btn" id="cartBtn">
+            🛒 <span class="cart-badge" id="cartCount">0</span>
+      </button>
+
+
+       <!-- tombol menu -->
+          <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h2>Selamat Datang di Lopasupa Coffee Beans Shop</h2>
+      <p>Kualitas tanpa batas cita rasa sempurna dari karya Kopi Bumi Nusantaraa.</p>
+      <a href="#products" class="btn">Lihat Produk</a>
+      <a href="#contact" class="btn">Mulai Sekarang</a>
+    </div>
+    <img src="Lopasupa Coffee.png" alt="Hero Image">
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <h2>Kenapa Memilih Kami?</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Cepat & Ringan</h3>
+        <p>Optimasi performa untuk loading super cepat.</p>
+      </div>
+      <div class="card">
+        <h3>Desain Profesional</h3>
+        <p>Tampilan modern yang meningkatkan kepercayaan.</p>
+      </div>
+      <div class="card">
+        <h3>Mudah Dikembangkan</h3>
+        <p>Siap diintegrasikan dengan sistem lain.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SECTION -->
+<section id="products">
+  <h2>Produk Kami</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card" data-name="Kopi Arabika Premium" data-price="85000">
+      <img src="a.jpg" alt="Kopi Arabika">
+      <h3>Kopi Arabika Premium</h3>
+      <p class="price">Rp 85.000</p>
+      <p class="desc">Biji kopi arabika pilihan dengan aroma floral.</p>
+
+      <div class="product-actions">
+        <button class="btn-outline add-to-cart">🛒 Keranjang</button>
+        <button class="btn small buy-now" href="https://wa.me/62895402914874">Beli Sekarang</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <h2>Siap Mengembangkan Bisnis?</h2>
+    <p>Kami bantu dari nol sampai online.</p>
+    <br>
+    <a href="https://wa.me/62895402914874" class="btn">Hubungi via WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Lopasupa. All rights reserved.
+  </footer>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Keranjang</h3>
+    <button id="closeCart">✕</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <!-- item masuk lewat JS -->
+  </div>
+
+  <div class="cart-footer">
+    <button class="btn" id="checkoutBtn">
+      Checkout via WhatsApp
+    </button>
+  </div>
+</div>
+
+</body>
+
+<script src="data.js"></script>
+</html>

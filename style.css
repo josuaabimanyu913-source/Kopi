@@ -1,0 +1,609 @@
+/* ===============================
+   ROOT VARIABLES (BRAND CONTROL)
+================================= */
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --dark: #0f172a;
+  --gray: #64748b;
+  --light: #f8fafc;
+  --white: #ffffff;
+
+  --radius: 14px;
+  --transition: all 0.3s ease;
+}
+
+/* ===============================
+   RESET & GLOBAL
+================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--dark);
+  line-height: 1.7;
+  background-size: contain;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(189, 166, 129);
+  padding: 18px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #502909;
+}
+
+nav a {
+  margin-left: 25px;
+  font-weight: 500;
+  color: rgb(107, 107, 107);
+  transition: var(--transition);
+}
+
+nav a:hover {
+  color: #502909;
+}
+
+.side-menu {
+  transform: translateX(100%);
+}
+
+.side-menu.active {
+  transform: translateX(0);
+}
+
+.overlay {
+  display: none;
+}
+
+.overlay.active {
+  display: block;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+
+
+/* ===============================
+   HERO SECTION
+================================= */
+.hero {
+  padding: 90px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #502909;
+  font-weight: bold;
+}
+
+.hero p {
+  color: var(--light);
+  margin-bottom: 35px;
+  font-size: 1.05rem;
+}
+
+.hero img {
+  border-radius: var(--radius);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* ===============================
+   BUTTON
+================================= */
+.btn {
+  display: inline-block;
+  padding: 14px 34px;
+  background: var(--gray);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: 999px;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: var(--dark);
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   SECTION GLOBAL
+================================= */
+section {
+  padding: 80px 10%;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* ===============================
+   FEATURES
+================================= */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+}
+
+.h2{
+  color: rgb(221, 191, 151);
+}
+
+.card {
+  background: var(--white);
+  padding: 35px;
+  border-radius: var(--radius);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+}
+
+.card p {
+  color: var(--gray);
+}
+
+/* ===============================
+   CTA SECTION
+================================= */
+.cta {
+  background: linear-gradient(135deg, var(--gray), var(--dark));
+  color: var(--white);
+  text-align: center;
+  border-radius: 30px;
+  margin: 0 10%;
+}
+
+.cta h2 {
+  color: var(--white);
+  margin-bottom: 20px;
+}
+
+.cta p {
+  opacity: 0.9;
+  margin-bottom: 35px;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+  padding: 35px 10%;
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .cta {
+    margin: 0 5%;
+  }
+}
+
+/* ===============================
+   PRODUCT SECTION
+================================= */
+#products {
+  background: rgb(241, 224, 192);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  justify-content: start; /* ⬅️ mulai dari kiri */
+}
+
+.product-card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+  transition: var(--transition);
+  text-align: center;
+  max-width: 420px;
+  margin: 0; /* ⬅️ INI KUNCI */
+}
+
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card h3 {
+  font-size: 1.05rem;
+  margin: 10px 0 4px;
+}
+
+.product-card .price {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.product-card .desc {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-bottom: 14px;
+}
+
+.product-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-outline,
+.btn.small {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+}
+
+
+/* ===============================
+   PRODUCT IMAGE – ROUNDED & SHADOW
+================================= */
+.product-card img {
+  width: 100%;
+  height: 120px;       /* DARI 150px → 120px */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+
+/* Efek hover biar makin "hidup" */
+.product-card:hover img {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+.product-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.product-card .price {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.product-card .desc {
+  font-size: 0.95rem;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+/* BUTTON VARIANT */
+.btn.small {
+  padding: 10px 24px;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   PRODUCT ACTION BUTTONS
+================================= */
+.product-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn-outline {
+  padding: 10px 18px;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* ===============================
+   SIDE MENU (MOBILE)
+================================ */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 260px;
+  height: 100vh;
+  background: #fff;
+  padding: 30px 20px;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.2);
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  z-index: 1001;
+}
+
+.side-menu.active {
+  transform: translateX(0);
+}
+
+/* HILANGKAN BULLET */
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+}
+
+.side-menu li {
+  margin-bottom: 20px;
+}
+
+.side-menu a {
+  color: var(--dark);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* CLOSE BUTTON */
+.close-menu {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* HUMBERGER BUTTON */
+.hamburger {
+  width: 30px;
+  height: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 4px;
+  background-color: #767679;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.hamburger:hover span {
+  background-color: #555;
+  background-color: #0d6efd; /* bootstrap blue */
+
+}
+
+
+/* ANIMASI JADI X */
+.hamburger.active span:nth-child(1) {
+  transform: translateY(13px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-13px) rotate(-45deg);
+}
+
+/* ===============================
+   NAVBAR RESPONSIVE FIX
+================================ */
+
+/* Desktop */
+.hamburger {
+  display: flex;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  nav a {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+    
+  }
+}
+
+.cart-btn {
+  position: relative;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ===============================
+   CART PANEL
+================================ */
+.cart-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  background: #fff;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.2);
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-panel.active {
+  transform: translateX(0);
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-header button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-items {
+  flex: 1;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.cart-item {
+  margin-bottom: 14px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.cart-item h4 {
+  font-size: 0.95rem;
+}
+
+.cart-item span {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cart-footer {
+  padding: 18px;
+  border-top: 1px solid #eee;
+}
+
+.cart-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.cart-info h4 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.remove-item {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.qty-control button {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.qty-control .qty {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 600;
+}
